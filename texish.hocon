@@ -1,16 +1,25 @@
-package { name = "newcm", version = "1.1.0", license = "GFL", texish = "0.0.5" }
-packages {
-  newcmmath = "1.1.0"
-}
-typeface {
-  title = "New Computer Modern"
-  math = "newcmmath"
-  license = "fonts/NewComputerModern/GUST-FONT-LICENSE.txt"
-  script = "Latn"
-  faces = [
-    { file = "fonts/NewComputerModern/NewCM10-Regular.otf", style = "regular" }
-    { file = "fonts/NewComputerModern/NewCM10-Bold.otf", style = "bold" }
-    { file = "fonts/NewComputerModern/NewCM10-Italic.otf", style = "italic" }
-    { file = "fonts/NewComputerModern/NewCM10-BoldItalic.otf", style = "bold italic" }
-  ]
+package { name = "newcm", version = "1.2.0", license = "GFL", texish = "0.0.7" }
+typefaces {
+  newcm {
+    title = "New Computer Modern"
+    math = "newcmmath"
+    license = "fonts/NewComputerModern/GUST-FONT-LICENSE.txt"
+    script = "Latn"
+    faces = [
+      { file = "fonts/NewComputerModern/NewCM10-Regular.otf", style = "regular" }
+      { file = "fonts/NewComputerModern/NewCM10-Bold.otf", style = "bold" }
+      { file = "fonts/NewComputerModern/NewCM10-Italic.otf", style = "italic" }
+      { file = "fonts/NewComputerModern/NewCM10-BoldItalic.otf", style = "bold italic" }
+    ]
+  }
+  newcmmath {
+    title = "New Computer Modern Math"
+    mathscr = "ss01"
+    license = "fonts/NewComputerModernMath/GUST-FONT-LICENSE.txt"
+    script = "Zmth"
+    ligatures = "none"
+    faces = [
+      { file = "fonts/NewComputerModernMath/NewCMMath-Regular.otf", style = "regular" }
+    ]
+  }
 }
