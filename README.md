@@ -12,7 +12,7 @@ Add it to a project:
 
 and name it in the document:
 
-    \typeface{newcm}
+    \setmainfont{New Computer Modern}
 
 The regular file is of version 7.1.1, and the other three of version 8.1.1.
 

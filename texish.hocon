@@ -1,5 +1,10 @@
-package { name = "newcm", version = "1.0.0", license = "GFL", texish = "0.0.4" }
+package { name = "newcm", version = "1.1.0", license = "GFL", texish = "0.0.5" }
+packages {
+  newcmmath = "1.1.0"
+}
 typeface {
+  title = "New Computer Modern"
+  math = "newcmmath"
   license = "fonts/NewComputerModern/GUST-FONT-LICENSE.txt"
   script = "Latn"
   faces = [
